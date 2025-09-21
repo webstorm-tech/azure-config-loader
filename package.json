@@ -1,0 +1,13 @@
+{
+  "name": "azure-config-loader",
+  "version": "0.0.0",
+  "description": "Loads Azure configuration from a YAML file for GitHub Actions",
+  "main": "main.js",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/webstorm-tech/azure-actions.git"
+  },
+  "author": "TJ Cappelletti <20914729+tj-cappelletti@users.noreply.github.com>",
+  "license": "MIT"
+}

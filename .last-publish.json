@@ -1,0 +1,9 @@
+{
+  "monorepo_sha": "749d8cdcbe551852b4c704050c0b253d9bee1fe2",
+  "published_at": "2025-09-21T14:13:06.5164106Z",
+  "published_by": "tj-cappelletti",
+  "pr_number": 2,
+  "commit_message": "feat(azure-config-loader): Create Azure Config Loader Action (#2)",
+  "pr_url": "https://github.com/webstorm-tech/azure-actions/pull/2",
+  "pr_title": "feat(azure-config-loader): Create Azure Config Loader Action"
+}
